@@ -1,8 +1,12 @@
-
 <!DOCTYPE html>
 <html lang="th">
 
 <head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous">
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -15,8 +19,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
 
     <style>
-
-
         * {
             box-sizing: border-box;
         }
@@ -289,9 +291,8 @@
         <h1>Workshop HTML Form</h1>
         <p class="subtitle">แบบฟอร์มกรอกข้อมูลส่วนบุคคล</p>
 
-        <form action="#" method="POST"
-              enctype="multipart/form-data"
-              onsubmit="event.preventDefault(); alert('ทดสอบส่งแบบฟอร์มสำเร็จ');">
+        <form action="#" method="POST" enctype="multipart/form-data"
+            onsubmit="event.preventDefault(); alert('ทดสอบส่งแบบฟอร์มสำเร็จ');">
 
             @csrf
 
@@ -302,42 +303,28 @@
             <div class="form-group">
                 <label for="firstname">ชื่อ</label>
 
-                <input type="text"
-                       id="firstname"
-                       name="firstname"
-                       placeholder="กรอกชื่อ"
-                       required>
+                <input type="text" id="firstname" name="firstname" placeholder="กรอกชื่อ" required>
             </div>
 
 
             <div class="form-group">
                 <label for="lastname">สกุล</label>
 
-                <input type="text"
-                       id="lastname"
-                       name="lastname"
-                       placeholder="กรอกนามสกุล"
-                       required>
+                <input type="text" id="lastname" name="lastname" placeholder="กรอกนามสกุล" required>
             </div>
 
 
             <div class="form-group">
                 <label for="birthday">วัน/เดือน/ปีเกิด</label>
 
-                <input type="date"
-                       id="birthday"
-                       name="birthday">
+                <input type="date" id="birthday" name="birthday">
             </div>
 
 
             <div class="form-group">
                 <label for="age">อายุ</label>
 
-                <input type="number"
-                       id="age"
-                       name="age"
-                       min="0"
-                       placeholder="ระบุอายุ">
+                <input type="number" id="age" name="age" min="0" placeholder="ระบุอายุ">
             </div>
 
 
@@ -347,16 +334,12 @@
                 <div class="options">
 
                     <label>
-                        <input type="radio"
-                               name="gender"
-                               value="male">
+                        <input type="radio" name="gender" value="male">
                         ชาย
                     </label>
 
                     <label>
-                        <input type="radio"
-                               name="gender"
-                               value="female">
+                        <input type="radio" name="gender" value="female">
                         หญิง
                     </label>
 
@@ -367,20 +350,14 @@
             <div class="form-group">
                 <label for="photo">รูป</label>
 
-                <input type="file"
-                       id="photo"
-                       name="photo"
-                       accept="image/*">
+                <input type="file" id="photo" name="photo" accept="image/*">
             </div>
 
 
             <div class="form-group">
                 <label for="address">ที่อยู่</label>
 
-                <textarea id="address"
-                          name="address"
-                          rows="3"
-                          placeholder="กรอกที่อยู่"></textarea>
+                <textarea id="address" name="address" rows="3" placeholder="กรอกที่อยู่"></textarea>
             </div>
 
 
@@ -411,23 +388,17 @@
                 <div class="options">
 
                     <label>
-                        <input type="radio"
-                               name="music"
-                               value="folk">
+                        <input type="radio" name="music" value="folk">
                         เพื่อชีวิต
                     </label>
 
                     <label>
-                        <input type="radio"
-                               name="music"
-                               value="country">
+                        <input type="radio" name="music" value="country">
                         ลูกทุ่ง
                     </label>
 
                     <label>
-                        <input type="radio"
-                               name="music"
-                               value="other">
+                        <input type="radio" name="music" value="other">
                         อื่น ๆ
                     </label>
 
@@ -437,10 +408,7 @@
 
             <label class="consent">
 
-                <input type="checkbox"
-                       name="consent"
-                       value="1"
-                       required>
+                <input type="checkbox" name="consent" value="1" required>
 
                 ยินยอมให้เก็บข้อมูล
 
